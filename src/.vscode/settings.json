@@ -1,0 +1,26 @@
+{
+    "ROS2.distro": "humble",
+    "python.autoComplete.extraPaths": [
+        "/home/tuedepzai/turtlebot3_ws/build/turtlebot3_teleop",
+        "/home/tuedepzai/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages",
+        "/home/tuedepzai/turtlebot3_ws/build/turtlebot3_example",
+        "/home/tuedepzai/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages",
+        "/home/tuedepzai/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages",
+        "/home/tuedepzai/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages",
+        "/home/tuedepzai/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/tuedepzai/turtlebot3_ws/build/turtlebot3_teleop",
+        "/home/tuedepzai/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages",
+        "/home/tuedepzai/turtlebot3_ws/build/turtlebot3_example",
+        "/home/tuedepzai/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages",
+        "/home/tuedepzai/turtlebot3_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages",
+        "/home/tuedepzai/turtlebot3_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages",
+        "/home/tuedepzai/turtlebot3_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "cmake.sourceDirectory": "/home/tuedepzai/ros2_tutorial_ws/src/my_robot_description"
+}
